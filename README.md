@@ -50,7 +50,7 @@ The UML class diagram is located in `src/resources/class_diagram_23271.png`.
 ---
 
 ## 5. Git Log Usernames & Student IDs
-*(To be matched with Git log screenshots in `src/resources/git_log_23271_1.png`)*
+*(To be matched with Git log screenshots in `src/resources/git_log_23271_1.png` and `src/resources/git_log_23271_2.png`)*
 
 | Git Username | Student ID | Primary Responsibilities |
 | :--- | :--- | :--- |
